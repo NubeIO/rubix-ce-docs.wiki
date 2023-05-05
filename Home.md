@@ -1,6 +1,6 @@
-# Contributing to the Docusaurus Site
-We welcome contributions to our Docusaurus site! This guide will walk you through the steps to update and add content to the site.
-Prerequisites
+# Contributing to the Rubix Docs
+### We welcome contributions to our Docusaurus site! This guide will walk you through the steps to update and add content to the site.
+### Prerequisites
 To contribute to the Docusaurus site, you will need:
  - A GitHub account
  - Write access to the repository containing the site
