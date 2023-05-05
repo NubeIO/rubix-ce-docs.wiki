@@ -29,7 +29,7 @@ To test your changes before submitting a pull request:
 
  1. Run the site locally:
  2. yarn install
- 3. yarn build
+ 3. yarn start
  4. Open a web browser and go to http://localhost:3000/ to view the site with your changes.
 
 Submitting a Pull Request
