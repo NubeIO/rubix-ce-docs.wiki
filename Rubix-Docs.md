@@ -1,13 +1,13 @@
 # Contributing to the Rubix Docs
-### We welcome contributions to our Rubix Docs! This guide will walk you through the steps to update and add content to the site.
+We welcome contributions to our Rubix Docs! This guide will walk you through the steps to update and add content to the site.
 # Prerequisites
-## To contribute to the Rubix Docs, you will need:
+### To contribute to the Rubix Docs, you will need:
  - A GitHub account
  - Write access to the repository containing the site
  - A local installation of Git
  - A text editor
 Updating Content
-## To update content on the site:
+### To update content on the site:
  1. Clone the repository to your local machine using Git:
  2. bash
   - git clone https://github.com/NubeIO/rubix-ce-docs.git
