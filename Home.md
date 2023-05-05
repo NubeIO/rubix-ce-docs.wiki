@@ -1,4 +1,4 @@
-Contributing to the Docusaurus Site
+# Contributing to the Docusaurus Site
 We welcome contributions to our Docusaurus site! This guide will walk you through the steps to update and add content to the site.
 Prerequisites
 To contribute to the Docusaurus site, you will need:
@@ -10,13 +10,12 @@ Updating Content
 To update content on the site:
  1. Clone the repository to your local machine using Git:
  2. bash
-  - git clone https://github.com/username/repo.git
+  - git clone https://github.com/NubeIO/rubix-ce-docs.git
 
 Make changes to the relevant Markdown files in your text editor.
 
 Commit your changes to your local Git repository:
 
-  - sql
   - git add .
   - git commit -m "Update site content"
 
@@ -29,10 +28,9 @@ Testing Changes
 To test your changes before submitting a pull request:
 
  1. Run the site locally:
- 2. sql
- 3. npm install
- 4. npm start
- 5. Open a web browser and go to http://localhost:3000/ to view the site with your changes.
+ 2. yarn install
+ 3. yarn build
+ 4. Open a web browser and go to http://localhost:3000/ to view the site with your changes.
 
 Submitting a Pull Request
 
