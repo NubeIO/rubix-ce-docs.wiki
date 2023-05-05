@@ -2,17 +2,18 @@
 **We welcome contributions to our Rubix Docs! This guide will walk you through the steps to update and add content to the site.**
 
 ## Prerequisites
-### To contribute to the Rubix Docs, you will need:
+### To contribute to the Rubix Docs, you will need the following:
  - A GitHub account
  - Write access to the repository containing the site
  - A local installation of Git
  - A text editor
-Updating Content
-### To update content on the site:
- 1. Clone the repository to your local machine using Git:
 
-  - bash
-```
+## Updating Content
+
+### To edit the content on the site:
+ 1. Clone the repository to your local machine using Git:
+ 
+```bash
   git clone https://github.com/NubeIO/rubix-ce-docs.git
 ```
 
@@ -20,22 +21,21 @@ Updating Content
 
  3. Commit your changes to your local Git repository:
 
-  - sql
-```
+```bash
   git add .
   git commit -m "Update site content Rubix Docs"
 ```
  4. Push your changes to the remote repository:
-  - perl
- ```
+
+```bash
   git push
 ```
 
 ### To test your changes before submitting a pull request:
 
  5. Run the site locally:
-  - sql
-```
+
+```bash
   yarn install
   yarn start
 ```
@@ -45,11 +45,11 @@ Updating Content
 
 ### Once you have tested your changes and are happy with them, you can submit a pull request:
 
- 1. Go to the repository on GitHub and click on the “Pull Requests” tab.
- 2. Click the “New pull request” button.
- 3. The branch you want to merge into main
- 4. Click the “Create pull request” button.
- 5. Add a title and description for your pull request, and click the “Create pull request” button.
+ 1. Go to the GitHub repository and click the **Pull Requests** tab.
+ 2. Click the **New pull request** button.
+ 3. The branch you want to merge into **main** branch.
+ 4. Click the **Create pull request** button.
+ 5. Add a title and description for your pull request, and click the **Create pull request** button.
 
 ## Conclusion
 
