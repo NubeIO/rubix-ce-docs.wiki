@@ -14,16 +14,16 @@ Updating Content
 
 Make changes to the relevant Markdown files in your text editor.
 
-## Commit your changes to your local Git repository:
+### Commit your changes to your local Git repository:
 
   - git add .
   - git commit -m "Update site content"
 
-## Push your changes to the remote repository:
+### Push your changes to the remote repository:
   - perl
  1. git push origin HEAD
 
-## Testing Changes
+### Testing Changes
 
 ### To test your changes before submitting a pull request:
 
@@ -32,7 +32,7 @@ Make changes to the relevant Markdown files in your text editor.
  3. yarn start
  4. Open a web browser and go to http://localhost:3000/ to view the site with your changes.
 
-## Submitting a Pull Request
+### Submitting a Pull Request
 
 ### Once you have tested your changes and are happy with them, you can submit a pull request:
 
