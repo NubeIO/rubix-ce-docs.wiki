@@ -16,6 +16,7 @@ Commit your changes to your local Git repository:
   - sql
   - git add .
   - git commit -m "Update site content"
+
 Push your changes to the remote repository:
   - perl
  1. git push
