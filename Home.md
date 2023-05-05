@@ -23,19 +23,27 @@ Commit your changes to your local Git repository:
 Push your changes to the remote repository:
   - perl
  1. git push
+
 Testing Changes
+
 To test your changes before submitting a pull request:
+
  1. Run the site locally:
  2. sql
  3. npm install
  4. npm start
  5. Open a web browser and go to http://localhost:3000/ to view the site with your changes.
+
 Submitting a Pull Request
+
 Once you have tested your changes and are happy with them, you can submit a pull request:
+
  1. Go to the repository on GitHub and click on the “Pull Requests” tab.
  2. Click the “New pull request” button.
  3. Choose the branch containing your changes and the branch you want to merge into.
  4. Click the “Create pull request” button.
  5. Add a title and description for your pull request, and click the “Create pull request” button.
+
 Conclusion
+
 Congratulations, you have contributed to the Docusaurus site! Thank you for your contribution.
