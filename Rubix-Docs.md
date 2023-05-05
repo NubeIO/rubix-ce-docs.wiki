@@ -11,28 +11,35 @@ Updating Content
 ### To update content on the site:
  1. Clone the repository to your local machine using Git:
 
- `bash`
-  `- git clone https://github.com/NubeIO/rubix-ce-docs.git`
+  - bash
+```
+  git clone https://github.com/NubeIO/rubix-ce-docs.git
+```
 
-Make changes to the relevant Markdown files in your text editor.
+ 2. Make changes to the relevant Markdown files in your text editor.
 
-### Commit your changes to your local Git repository:
+ 3. Commit your changes to your local Git repository:
 
-  - git add .
-  - git commit -m "Update site content Rubix Docs"
-
-### Push your changes to the remote repository:
+  - sql
+```
+  git add .
+  git commit -m "Update site content Rubix Docs"
+```
+ 4. Push your changes to the remote repository:
   - perl
- 1. git push origin HEAD
-
-## Testing Changes
+ ```
+  git push
+```
 
 ### To test your changes before submitting a pull request:
 
- 1. Run the site locally:
- 2. yarn install
- 3. yarn start
- 4. Open a web browser and go to http://localhost:3000/ to view the site with your changes.
+ 5. Run the site locally:
+  - sql
+```
+  yarn install
+  yarn start
+```
+ 6. Open a web browser and go to http://localhost:3000/ to view the site with your changes.
 
 ## Submitting a Pull Request
 
@@ -40,7 +47,7 @@ Make changes to the relevant Markdown files in your text editor.
 
  1. Go to the repository on GitHub and click on the “Pull Requests” tab.
  2. Click the “New pull request” button.
- 3. Choose the branch containing your changes and the branch you want to merge into.
+ 3. The branch you want to merge into main
  4. Click the “Create pull request” button.
  5. Add a title and description for your pull request, and click the “Create pull request” button.
 
