@@ -31,6 +31,13 @@
   git push
 ```
 
+### editing the home page
+
+https://github.com/NubeIO/rubix-ce-docs/blob/main/src/pages/index.tsx#L15
+
+https://github.com/NubeIO/rubix-ce-docs/blob/main/src/components/HomepageFeatures/index.tsx#L14
+
+
 ### To test your changes before submitting a pull request:
 
  5. Run the site locally:
