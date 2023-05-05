@@ -42,6 +42,6 @@ Make changes to the relevant Markdown files in your text editor.
  4. Click the “Create pull request” button.
  5. Add a title and description for your pull request, and click the “Create pull request” button.
 
-Conclusion
+## Conclusion
 
-Congratulations, you have contributed to the Rubix Docs! Thank you for your contribution.
+### Congratulations, you have contributed to the Rubix Docs! Thank you for your contribution.
