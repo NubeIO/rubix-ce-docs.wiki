@@ -1,5 +1,5 @@
 # Contributing to the Rubix Docs
-We welcome contributions to our Rubix Docs! This guide will walk you through the steps to update and add content to the site.
+### We welcome contributions to our Rubix Docs! This guide will walk you through the steps to update and add content to the site.
 ## Prerequisites
 ### To contribute to the Rubix Docs, you will need:
  - A GitHub account
@@ -17,7 +17,7 @@ Make changes to the relevant Markdown files in your text editor.
 ### Commit your changes to your local Git repository:
 
   - git add .
-  - git commit -m "Update site content"
+  - git commit -m "Update site content Rubix Docs"
 
 ### Push your changes to the remote repository:
   - perl
