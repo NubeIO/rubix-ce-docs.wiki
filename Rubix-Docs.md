@@ -45,4 +45,4 @@ Make changes to the relevant Markdown files in your text editor.
 
 ## Conclusion
 
-### Congratulations, you have contributed to the Rubix Docs! Thank you for your contribution.
+**Congratulations, you have contributed to the Rubix Docs! Thank you for your contribution.**
