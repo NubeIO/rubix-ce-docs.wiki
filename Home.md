@@ -11,8 +11,10 @@ To update content on the site:
  1. Clone the repository to your local machine using Git:
  2. bash
   - git clone https://github.com/username/repo.git
+
 Make changes to the relevant Markdown files in your text editor.
 Commit your changes to your local Git repository:
+
   - sql
   - git add .
   - git commit -m "Update site content"
