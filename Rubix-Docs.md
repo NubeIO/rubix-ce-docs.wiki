@@ -50,6 +50,8 @@
  3. The branch you want to merge into **main** branch.
  4. Click the **Create pull request** button.
  5. Add a title and description for your pull request, and click the **Create pull request** button.
+ 6. merge PR (wait for the github actions to finish before deleting the branch)
+
 
 ## Conclusion
 
