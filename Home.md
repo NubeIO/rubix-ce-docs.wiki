@@ -13,6 +13,7 @@ To update content on the site:
   - git clone https://github.com/username/repo.git
 
 Make changes to the relevant Markdown files in your text editor.
+
 Commit your changes to your local Git repository:
 
   - sql
