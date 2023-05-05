@@ -10,7 +10,7 @@
 Updating Content
 ### To update content on the site:
  1. Clone the repository to your local machine using Git:
- `2. bash`
+ `bash`
   `- git clone https://github.com/NubeIO/rubix-ce-docs.git`
 
 Make changes to the relevant Markdown files in your text editor.
